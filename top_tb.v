@@ -48,9 +48,7 @@ initial begin
     #20 rst = 1'b0; adr1_rom = 3'd2; adr2_rom = 3'd3; adr3_rom = 3'd4; adr4_rom = 3'd6; adr_ram = 3'd2; // matrix multiplication for c21
     #450 rst = 1'b1;
     
-    #20 rst = 1'b0; adr1_rom = 3'd2; adr2_rom = 3'd3; adr3_rom = 3'd5; adr4_rom = 3'd7; adr_ram = 3'd3; // matrix multiplication for c22
-    #450 adr_ram = 3'd0; // overwritting ram address 0 with c22  
-    
+    #20 rst = 1'b0; adr1_rom = 3'd2; adr2_rom = 3'd3; adr3_rom = 3'd5; adr4_rom = 3'd7; adr_ram = 3'd3; // matrix multiplication for c22  
 	#450 $stop;
 	
 end
